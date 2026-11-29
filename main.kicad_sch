@@ -1,0 +1,818 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5fab52e9-5115-430f-b99d-1e073b01276f")
+	(paper "A4")
+	(title_block
+		(title "Stardrive Shield")
+		(date "Date")
+		(rev "1.0")
+		(company "Marco's LAB")
+		(comment 1 "Marco Mascolini")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 96.52 138.43) (xy 133.35 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "008c5446-001e-43b3-a639-c8d85fc584ff")
+	)
+	(bus
+		(pts
+			(xy 96.52 109.22) (xy 133.35 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04107aab-947e-456f-8a10-68bb422eef11")
+	)
+	(wire
+		(pts
+			(xy 96.52 73.66) (xy 133.35 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b2a92a8-4fd1-47dc-b424-a077f59b0bfa")
+	)
+	(wire
+		(pts
+			(xy 96.52 133.35) (xy 133.35 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20491f5f-6088-485c-a46c-e38055af54e7")
+	)
+	(wire
+		(pts
+			(xy 96.52 86.36) (xy 133.35 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2684843a-ad46-4571-a5a7-1f8004f06299")
+	)
+	(bus
+		(pts
+			(xy 96.52 83.82) (xy 133.35 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26eb071f-9fca-4780-83de-12483843d0b1")
+	)
+	(bus
+		(pts
+			(xy 96.52 68.58) (xy 133.35 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "494d38be-324a-4b85-b95b-0fc4ab2a34ed")
+	)
+	(wire
+		(pts
+			(xy 96.52 135.89) (xy 133.35 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56e9a27c-4efa-47c1-a69a-2cfce8c8266e")
+	)
+	(wire
+		(pts
+			(xy 96.52 128.27) (xy 133.35 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68fee409-cd01-4f5f-aef5-4c34637ef7e3")
+	)
+	(wire
+		(pts
+			(xy 96.52 123.19) (xy 133.35 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a044e55-1a1c-4814-8c1a-750bb5322922")
+	)
+	(wire
+		(pts
+			(xy 96.52 76.2) (xy 133.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7012052e-b023-4b25-a8f0-3266f32e466f")
+	)
+	(wire
+		(pts
+			(xy 96.52 114.3) (xy 133.35 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8930d60f-6a99-4d8c-9586-e8f5b0f9905a")
+	)
+	(wire
+		(pts
+			(xy 96.52 78.74) (xy 133.35 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d4ef062-59d8-4e70-8144-36fe50c44a3c")
+	)
+	(wire
+		(pts
+			(xy 96.52 125.73) (xy 133.35 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0cb43e-7172-4d75-b256-d80c71ebd615")
+	)
+	(wire
+		(pts
+			(xy 96.52 116.84) (xy 133.35 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01703e3-489d-432b-8fdc-0da237f8f660")
+	)
+	(bus
+		(pts
+			(xy 96.52 66.04) (xy 133.35 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acd8fb33-ee4c-4ff8-8e3b-35b7a1918124")
+	)
+	(wire
+		(pts
+			(xy 96.52 91.44) (xy 133.35 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6d47ea3-4694-4c5a-9092-d7d88e68b40f")
+	)
+	(bus
+		(pts
+			(xy 96.52 71.12) (xy 133.35 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c24aa744-07b3-4b3b-bc5f-2fb002806494")
+	)
+	(bus
+		(pts
+			(xy 96.52 111.76) (xy 133.35 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca2b9341-f497-4699-877d-ebe350ee67b3")
+	)
+	(wire
+		(pts
+			(xy 96.52 88.9) (xy 133.35 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7b920ba-6ce0-41c7-890e-fd127ab8a8f8")
+	)
+	(wire
+		(pts
+			(xy 96.52 93.98) (xy 133.35 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2949efb-6b19-4361-be02-861b615b74dc")
+	)
+	(wire
+		(pts
+			(xy 96.52 81.28) (xy 133.35 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3df77d7-47bf-4443-8b25-337027325ced")
+	)
+	(sheet
+		(at 133.35 104.775)
+		(size 26.035 40.005)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7ea4a3a7-1ff2-4a26-a223-7dcddf3c0731")
+		(property "Sheetname" "Inverter"
+			(at 133.35 104.0634 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Inverter.kicad_sch"
+			(at 133.35 145.3646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENABLE" input
+			(at 133.35 116.84 180)
+			(uuid "d71b73c1-6961-44ab-9110-1bbb3f6530ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{PWM}" input
+			(at 133.35 109.22 180)
+			(uuid "197f9531-9f65-4f90-8557-91123f11047a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{SPI}" bidirectional
+			(at 133.35 111.76 180)
+			(uuid "f46d7f92-4ccb-45d9-b69e-69aefd185d25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CURR1" output
+			(at 133.35 123.19 180)
+			(uuid "21356dfc-adb3-492c-a39a-409f04c606d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CURR2" output
+			(at 133.35 125.73 180)
+			(uuid "b1e1ea31-f97e-4862-abfb-1f54c24fd575")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CURR3" output
+			(at 133.35 128.27 180)
+			(uuid "a8018a66-c001-4c58-95be-3c3cc93c39cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nFAULT" output
+			(at 133.35 114.3 180)
+			(uuid "9cbb1a3a-ed1c-4031-8861-45c468288628")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PH_VOLT1" output
+			(at 133.35 133.35 180)
+			(uuid "b5680cd9-5f89-4f6b-a48f-64201c20e892")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PH_VOLT2" output
+			(at 133.35 135.89 180)
+			(uuid "1b133479-2dda-40f5-9f50-6367f733db25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PH_VOLT3" output
+			(at 133.35 138.43 180)
+			(uuid "5f85ab61-2281-44b5-9c57-1ebb5b00a18f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MLP-001_STARDRIVE_SHIELD"
+				(path "/efb4a1d9-7d03-4f5f-a7c7-22dd63859faa"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 63.5)
+		(size 33.02 82.55)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aa0301c6-ccd4-4f08-9a0a-9e8aa522920f")
+		(property "Sheetname" "Nucleo Morpho Connectors"
+			(at 63.5 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NucleoMortphoConnectors.kicad_sch"
+			(at 63.5 146.6346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN1{CAN}" bidirectional
+			(at 96.52 66.04 0)
+			(uuid "39fd35f2-39dc-4ac6-b39d-9e647a9dc017")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CURR2" input
+			(at 96.52 125.73 0)
+			(uuid "2d60994f-dd87-43f6-9a23-ccb813f48516")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HALL{HALL}" input
+			(at 96.52 68.58 0)
+			(uuid "f5d4df33-6801-48cc-8500-fa0efcb4fc97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C1{I2C}" bidirectional
+			(at 96.52 71.12 0)
+			(uuid "35e61f3e-5568-46d2-9f06-94a26a461b8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_B" output
+			(at 96.52 78.74 0)
+			(uuid "00074017-0311-4532-91a3-eec9bad50465")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_G" output
+			(at 96.52 76.2 0)
+			(uuid "13519b3e-3b81-49a6-b183-6d2235de9c7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_R" output
+			(at 96.52 73.66 0)
+			(uuid "26529034-99f8-4615-a536-b5443e5573fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOT_TEMP" input
+			(at 96.52 81.28 0)
+			(uuid "54cccb96-c253-4601-ab7c-64c6e19be14e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nFAULT" input
+			(at 96.52 114.3 0)
+			(uuid "5dae3612-54fe-4dc0-8ac6-953b7a0e3e3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1{SPI}" bidirectional
+			(at 96.52 111.76 0)
+			(uuid "dc1d842a-655e-47f5-81f0-f8f3b6331164")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI3{SPI}" bidirectional
+			(at 96.52 83.82 0)
+			(uuid "a22ad686-9335-4784-9eb7-8d25f7b5d43a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TEMP1" input
+			(at 96.52 86.36 0)
+			(uuid "5e1bfd5b-e20f-4a0d-aa67-72db4b796842")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TEMP2" input
+			(at 96.52 88.9 0)
+			(uuid "fa5c56be-5ada-4342-a1cd-a4335ea27a0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TEMP3" input
+			(at 96.52 91.44 0)
+			(uuid "752e9d2c-1497-420e-a883-67650a38d32f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "THROTTLE" input
+			(at 96.52 93.98 0)
+			(uuid "76cd52a4-3fe5-4b5f-a67e-8f8bc7d6bc38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TIM1{PWM}" output
+			(at 96.52 109.22 0)
+			(uuid "4450d461-8af0-42fb-996d-ddd04ae29a23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PH_VOLT1" input
+			(at 96.52 133.35 0)
+			(uuid "ec57052c-1aa4-49a7-8d2d-76d51759782d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PH_VOLT2" input
+			(at 96.52 135.89 0)
+			(uuid "f4ceac75-bf8c-466d-b874-71bfd797f39b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PH_VOLT3" input
+			(at 96.52 138.43 0)
+			(uuid "fa4c0b51-918d-4c1a-ba98-2b585318ecc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENABLE" output
+			(at 96.52 116.84 0)
+			(uuid "ecb6bec9-8f27-4605-849f-3c606141fab7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CURR1" input
+			(at 96.52 123.19 0)
+			(uuid "c34dd0ec-1863-4e26-9b70-0744e4cb2f1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CURR3" input
+			(at 96.52 128.27 0)
+			(uuid "7d315833-84e2-49d6-ad89-aae5483aabee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MLP-001_STARDRIVE_SHIELD"
+				(path "/efb4a1d9-7d03-4f5f-a7c7-22dd63859faa"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 63.5)
+		(size 26.035 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c8e8d21e-3b8f-4cba-ae34-110edbb7f947")
+		(property "Sheetname" "Wire-Board Connectors"
+			(at 133.35 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "WireBoard_Connectors.kicad_sch"
+			(at 133.35 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED_B" input
+			(at 133.35 78.74 180)
+			(uuid "0eedacd0-3591-4afd-9229-5a4c518732f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_G" input
+			(at 133.35 76.2 180)
+			(uuid "03164e38-59b5-4cc5-9aa5-f9f060e0702d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_R" input
+			(at 133.35 73.66 180)
+			(uuid "b5db98c7-3bb1-4e90-a782-305ead5622de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOT_TEMP" output
+			(at 133.35 81.28 180)
+			(uuid "e99df8ec-2b19-4745-9a42-5ce789a83274")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP1" output
+			(at 133.35 86.36 180)
+			(uuid "2e2e2e25-a2c5-4371-9510-2520adad5d17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP2" output
+			(at 133.35 88.9 180)
+			(uuid "9afbfb04-8781-45a5-81f8-bd0a9f7b5aea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP3" output
+			(at 133.35 91.44 180)
+			(uuid "5b78b448-b2bd-4305-a1aa-56fc78469621")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{CAN}" bidirectional
+			(at 133.35 66.04 180)
+			(uuid "0abff6dd-90bc-45b2-b55b-650829d22c9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{HALL}" output
+			(at 133.35 68.58 180)
+			(uuid "46fa9ae2-099f-464d-8bf6-5c9a857136c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{I2C}" bidirectional
+			(at 133.35 71.12 180)
+			(uuid "330d5e9b-68b8-4ef5-bda7-f2be966b5a07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{SPI}" bidirectional
+			(at 133.35 83.82 180)
+			(uuid "aba8f4c8-0277-48ee-bf29-7b435ea6a111")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "THROTTLE" output
+			(at 133.35 93.98 180)
+			(uuid "2175fe87-d840-4105-81aa-2d77003b378c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "MLP-001_STARDRIVE_SHIELD"
+				(path "/efb4a1d9-7d03-4f5f-a7c7-22dd63859faa"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "2")
+		)
+	)
+)

@@ -1,0 +1,126 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a79237d1-365f-4511-ad7b-06aad3733e0f")
+	(paper "A4")
+	(title_block
+		(title "Stardrive Shield 8323")
+		(date "Date")
+		(rev "1.0")
+		(company "Marco's LAB")
+		(comment 1 "Marco Mascolini")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 165.1 106.68)
+		(end 195.58 111.76)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 194 194 194 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 194 1)
+		)
+		(uuid "05361976-009c-4b3a-8e34-679ae44e8175")
+	)
+	(rectangle
+		(start 165.1 68.58)
+		(end 195.58 73.66)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 194 194 194 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 194 1)
+		)
+		(uuid "0f133cfc-cf29-4241-90d5-2b544f375404")
+	)
+	(rectangle
+		(start 195.58 60.96)
+		(end 226.06 88.9)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 255 255 0.6)
+		)
+		(uuid "420c914e-5d65-43da-9f3f-8d72fe21b4fc")
+	)
+	(rectangle
+		(start 195.58 101.6)
+		(end 223.52 137.16)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 0 0 0.4901960784)
+		)
+		(uuid "49331190-da40-4942-b1f4-55074e41628f")
+	)
+	(rectangle
+		(start 109.22 60.96)
+		(end 165.1 134.62)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 132 0 0.5019607843)
+		)
+		(uuid "4b789dc4-d004-4406-ab78-2b95f6ecb796")
+	)
+	(text "Block 3"
+		(exclude_from_sim no)
+		(at 209.804 119.38 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "939bfab6-c82c-4a81-8d3b-0abf880c758c")
+	)
+	(text "Block 2"
+		(exclude_from_sim no)
+		(at 210.82 73.406 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "aad27e20-4a7d-4a70-a691-e3a49e70b645")
+	)
+	(text "Block 1"
+		(exclude_from_sim no)
+		(at 136.398 96.012 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "f6082385-2841-4e80-99c6-1097d7d439f0")
+	)
+	(sheet_instances
+		(path "/"
+			(page "2")
+		)
+	)
+)
