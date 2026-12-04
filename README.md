@@ -32,7 +32,7 @@ The board is pin-compatible with both the **NUCLEO-G474RE** and the **NUCLEO-F44
 |---|---|
 | **Supply voltage** | **24 V** nominal battery input |
 | **Gate driver** | TI **DRV8323RS** – 3× half-bridge gate driver, SPI-configurable, with integrated buck regulator and fault reporting (`nFAULT`, `ENABLE`) |
-| **Power stage** | 6× Infineon **BSZ099N06LS5** (60 V, OptiMOS™ 5) in three half-bridges; reinforced copper on the motor-phase paths |
+| **Power stage** | 6× Infineon **BSZ099N06LS5** (60 V, OptiMOS™ 5) in three half-bridges|
 | **Current sensing** | 3× TI **INA241A3** precision current-sense amplifiers on **1 mΩ** in-phase shunts, bidirectional (mid-rail reference) |
 | **Voltage sensing** | Per-phase voltage dividers (56 k / 3k3) for BEMF / sensorless estimation |
 | **Bulk input** | 4× 220 µF / 63 V electrolytics + 4× 4.7 µF / 100 V ceramics per half-bridge, **SMAJ26A** TVS on the battery input |
